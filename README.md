@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Enol González
 
-💻 Junior Frontend Developer at [Datamaran](https://www.datamaran.com/)  
+💻 Frontend Developer at [Datamaran](https://www.datamaran.com/)  
 🎨 Passionate about UX, UI design, usability, and meaningful user experiences.  
 💅 I absolutely love CSS, animations, and making apps *feel* right.  
 
