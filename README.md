@@ -3,11 +3,16 @@
   <img src="assets/hello-light.svg" alt="Hi, I'm Enol" width="220">
 </picture>
 
-Frontend developer at **[DKB Code Factory](https://www.dkbcodefactory.com/)**. I build business onboarding for one of Germany's largest digital banks.
+I'm a full-stack developer with a preference for the front end. I build web applications from scratch, currently for [DKB](https://www.dkbcodefactory.com/), one of Germany's leading digital banks.
 
-Vue by choice, React when the job asks for it.<br>
-Before: microfrontends and a design system migration at Datamaran.<br>
-On the side: [variable fonts](https://www.enol.dev/lab/variable-fonts) and [letters with physics](https://www.enol.dev/#contact).
+I love Vue, though I also work with other technologies like React when the job calls for it.
+
+These days I work a lot with AI to speed up my workflow, always with a manual review. I like details and pragmatic code. I love side projects, and whenever I can, I'm in the middle of one.
+
+Lover of coffee, design, culture, and music! Don't hesitate to get in touch and teach me something new!
+
+Best,<br>
+Enol
 
 <br>
 
