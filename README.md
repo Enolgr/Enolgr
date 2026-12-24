@@ -23,7 +23,10 @@ These days I work a lot with AI to speed up my workflow, always with a manual re
 
 <div align="center">
 
-<img src="assets/stack.svg" alt="Vue, Nuxt, React, TypeScript, Vite, Pinia, Tailwind CSS, PrimeVue, Vitest, Node.js, PostgreSQL" height="28">
+<picture>
+  <source media="all" srcset="assets/stack.svg">
+  <img src="assets/stack.svg" alt="Vue, Nuxt, React, TypeScript, Vite, Pinia, Tailwind CSS, PrimeVue, Vitest, Node.js, PostgreSQL" height="28">
+</picture>
 
 </div>
 
