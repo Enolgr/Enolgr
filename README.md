@@ -19,7 +19,7 @@ These days I work a lot with AI to speed up my workflow, always with a manual re
 
 <picture><source media="(min-width: 601px)" srcset="assets/blank.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/mug-dark.svg"><img src="assets/mug-light.svg" alt="" align="right"></picture>Lover of coffee, design, culture, and music! Don't hesitate to get in touch and teach me something new!
 
-<br>
+<br clear="right">
 
 <div align="center">
 
