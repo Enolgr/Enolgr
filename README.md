@@ -27,7 +27,7 @@ These days I work a lot with AI to speed up my workflow, always with a manual re
 
 </div>
 
-<br>
+<br><br>
 
 <div align="center">
 
