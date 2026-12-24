@@ -14,7 +14,7 @@ These days I work a lot with AI to speed up my workflow, always with a manual re
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/review-dark.svg">
-  <img src="assets/review-light.svg" alt="The AI writes: I craft seamless digital experiences. I cross it out and write: I build web apps." width="380">
+  <img src="assets/review-light.svg" alt="The AI writes: return isReady === true ? true : false. I review it and leave: return isReady" width="380">
 </picture>
 </p>
 
