@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/greeting-dark.svg">
-  <img src="assets/greeting-light.svg" alt="Hi, I'm Enol" width="245">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg">
+  <img src="assets/hello-light.svg" alt="Hi, I'm Enol" width="220">
 </picture>
 </p>
 
@@ -10,13 +10,6 @@ I'm a full-stack developer with a preference for the front end. I build web appl
 I love Vue, though I also work with other technologies like React when the job calls for it.
 
 These days I work a lot with AI to speed up my workflow, always with a manual review. I like details and pragmatic code. I love side projects, and whenever I can, I'm in the middle of one.
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/code-review-dark.svg">
-  <img src="assets/code-review-light.svg" alt="The AI writes: return isReady === true ? true : false. I review it and leave: return isReady" width="380">
-</picture>
-</p>
 
 Lover of coffee, design, culture, and music! Don't hesitate to get in touch and teach me something new!
 
@@ -29,3 +22,12 @@ Best,<br>Enol
 <br>
 
 **[enol.dev](https://www.enol.dev)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/enolgonzalez/) &nbsp;·&nbsp; [Say hi](mailto:hola@enol.dev)
+
+<br>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/coffee-dark.svg">
+  <img src="assets/coffee-light.svg" alt="A mug of coffee is raised and spills a little" width="110">
+</picture>
+</p>
