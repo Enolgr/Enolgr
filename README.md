@@ -3,9 +3,11 @@
   <img src="assets/hello-light.svg" alt="Hi, I'm Enol" width="220">
 </picture>
 
-Frontend developer at **[DKB Code Factory](https://www.dkbcodefactory.com/)**, working on business banking for one of Germany's largest digital banks.
+Frontend developer at **[DKB Code Factory](https://www.dkbcodefactory.com/)**. I build business onboarding for one of Germany's largest digital banks.
 
-Vue fan, also working with React. I care about strict types, components with clear APIs, and tests that make refactoring safe.
+Vue by choice, React when the job asks for it.<br>
+Before: microfrontends and a design system migration at Datamaran.<br>
+On the side: [variable fonts](https://www.enol.dev/lab/variable-fonts) and [letters with physics](https://www.enol.dev/#contact).
 
 <br>
 
