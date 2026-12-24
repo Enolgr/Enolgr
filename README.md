@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg">
-  <img src="assets/hello-light.svg" alt="Hi, I'm Enol" width="480">
+  <img src="assets/hello-light.svg" alt="Hi, I'm Enol" width="300">
 </picture>
 
 Frontend developer in Valencia. I love CSS, motion, and interfaces that *feel* right.
