@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg">
-  <img src="assets/hello-light.svg" alt="Hi, I'm Enol" width="220">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/greeting-dark.svg">
+  <img src="assets/greeting-light.svg" alt="Hi, I'm Enol" width="245">
 </picture>
 </p>
 
@@ -13,8 +13,8 @@ These days I work a lot with AI to speed up my workflow, always with a manual re
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/review-dark.svg">
-  <img src="assets/review-light.svg" alt="The AI writes: return isReady === true ? true : false. I review it and leave: return isReady" width="380">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/code-review-dark.svg">
+  <img src="assets/code-review-light.svg" alt="The AI writes: return isReady === true ? true : false. I review it and leave: return isReady" width="380">
 </picture>
 </p>
 
