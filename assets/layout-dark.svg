@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" width="120" height="96" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke="#ebeff5">
+<style>
+@media (prefers-reduced-motion:no-preference){rect{animation:8s cubic-bezier(.6,0,.2,1) infinite}.p{animation-name:p}.q{animation-name:q}.r{animation-name:r}}
+@keyframes p{0%,17%{width:40px}25%,42%{width:72px}50%,67%{width:24px}75%,92%{width:24px}100%{width:40px}}
+@keyframes q{0%,17%{x:48px;width:70px;height:34px}25%,42%{x:80px;width:38px;height:52px}50%,67%{x:32px;width:86px;height:52px}75%,92%{x:32px;width:86px;height:22px}100%{x:48px;width:70px;height:34px}}
+@keyframes r{0%,17%{x:48px;width:70px;y:44px;height:48px}25%,42%{x:80px;width:38px;y:62px;height:30px}50%,67%{x:32px;width:86px;y:62px;height:30px}75%,92%{x:32px;width:86px;y:32px;height:60px}100%{x:48px;width:70px;y:44px;height:48px}}
+</style>
+<rect class="p" x="2" y="2" width="40" height="90" rx="6"/>
+<rect class="q" x="48" y="2" width="70" height="34" rx="6"/>
+<rect class="r" x="48" y="44" width="70" height="48" rx="6" fill="#69a5ff" stroke="#69a5ff"/>
+</svg>
