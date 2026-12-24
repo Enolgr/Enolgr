@@ -3,7 +3,10 @@
   <img src="assets/hello-light.svg" alt="Hi, I'm Enol" width="220">
 </picture>
 
-Frontend developer in Valencia. I love CSS, motion, and interfaces that *feel* right.
+Frontend developer at **[DKB Code Factory](https://www.dkbcodefactory.com/)**, working on business banking for one of Germany's largest digital banks.
+
+I turn complex product flows into simple interfaces, on a codebase the whole team can build on.<br>
+I also interview frontend candidates and run AI workshops for the team.
 
 <br>
 
