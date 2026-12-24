@@ -1,49 +1,35 @@
-# 👋 Hi, I'm Enol González
+# Enol González
 
-💻 Frontend Developer at [Datamaran](https://www.datamaran.com/)  
-🎨 Passionate about UX, UI design, usability, and meaningful user experiences.  
-💅 I absolutely love CSS, animations, and making apps *feel* right.  
+Frontend Developer in Valencia, Spain. I work mostly with **Vue 3** and **TypeScript**.
 
----
+I build web products with how they're used in mind, not just how they're built.
 
-## 🧠 About me
-- Currently working at **Datamaran** as a frontend developer.  
-- Focused on building clean, minimal, and accessible interfaces.  
-- I deeply care about **usability**, **interaction**, and **user delight**.   
-- Portfolio → [enol.dev](https://enol.dev)  
+[enol.dev](https://www.enol.dev) · [LinkedIn](https://www.linkedin.com/in/enolgonzalez/) · [hola@enol.dev](mailto:hola@enol.dev) · [CV](https://www.enol.dev/CV_ENOL_EN.pdf)
 
----
+## Experience
 
-## 🛠️ Tech Stack
+- **[DKB Code Factory](https://www.dkbcodefactory.com/)**, 2026 - present. Onboarding flows for business banking and internal applications, for one of Germany's largest digital banks. I also take part in technical interviews and run internal workshops on AI.
+- **[Datamaran](https://www.datamaran.com/)**, 2025 - 2026. ESG analytics SaaS with a microfrontend architecture. Complex filtered tables, multi-step forms, and the design system migration to PrimeVue.
+- **Audiovisual production**, 2016 - 2023. Seven years coordinating technical teams at international live events. I still work with that mindset: real deadlines, quick decisions, and teamwork.
 
-**Frontend**
-  
-![Vue.js](https://img.shields.io/badge/Vue.js-000?style=flat&logo=vue.js)
-![Nuxt](https://img.shields.io/badge/Nuxt-000?style=flat&logo=nuxtdotjs)
-![React](https://img.shields.io/badge/React-000?style=flat&logo=react)
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=flat&logo=javascript)
-![CSS3](https://img.shields.io/badge/CSS3-000?style=flat&logo=css3)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-000?style=flat&logo=tailwindcss)
+## Stack
 
-**Backend & Databases**
-  
-![Java](https://img.shields.io/badge/Java-000?style=flat&logo=openjdk)
-![PHP](https://img.shields.io/badge/PHP-000?style=flat&logo=php)
-![NestJS](https://img.shields.io/badge/NestJS-000?style=flat&logo=nestjs)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=flat&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-000?style=flat&logo=mysql)
-![Docker](https://img.shields.io/badge/Docker-000?style=flat&logo=docker)
+| | |
+| --- | --- |
+| **Frontend** | Vue 3, Nuxt, JavaScript, TypeScript, Vite, HTML, CSS |
+| **UI** | PrimeVue, Tailwind, Figma |
+| **State & data** | Pinia, REST |
+| **Testing** | Vitest, Playwright, MSW |
+| **Backend** | Node.js, Express, H3 |
+| **Databases** | PostgreSQL, MongoDB |
 
----
+## Open source
 
-## 🌱 Currently Learning
-- Good practices and patterns — especially in **Vue**  
-- Advanced UX motion design and transitions  
-- Performance-driven frontend architecture  
-- Component libraries and design systems
+- [primevue-mcp](https://github.com/Enolgr/primevue-mcp): unofficial MCP server that gives AI tools access to PrimeVue components and design tokens.
+- [nuxt4-fullstack-starter](https://github.com/Enolgr/nuxt4-fullstack-starter): Nuxt 4 starter with Nuxt UI, Better Auth, and Drizzle ORM.
 
----
+## Writing and experiments
 
-## 🌍 Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=flat&logo=linkedin)](https://www.linkedin.com/in/enolgonzalez/)
-[![Website](https://img.shields.io/badge/enol.dev-000?style=flat)](https://enol.dev)
+- [Picking a Drag and Drop Library for Vue 3](https://www.enol.dev/articles/drag-and-drop-vue3): SortableJS, FormKit DnD, and Pragmatic drag and drop, compared for a production kanban board.
+- [From the stage to the code editor](https://www.enol.dev/articles/from-stage-to-code): what working in festivals and tours taught me about building software.
+- [Variable Fonts Playground](https://www.enol.dev/lab/variable-fonts): move the axes of a variable typeface and copy the CSS.
